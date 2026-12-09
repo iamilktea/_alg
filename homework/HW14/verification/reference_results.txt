@@ -1,0 +1,8 @@
+PASS: 104 independent semantic checks; Lean compilation NOT tested.
+I a: $a | 1 | normal
+Capture: (λ. $y) | 1 | normal
+SKK: (λ. #0) | 4 | normal
+SUCC 2: (λ. (λ. (#1 (#1 (#1 #0))))) | 3 | normal
+ADD 2 3: (λ. (λ. (#1 (#1 (#1 (#1 (#1 #0))))))) | 6 | normal
+MUL 2 3: (λ. (λ. (#1 (#1 (#1 (#1 (#1 (#1 #0)))))))) | 8 | normal
+Omega: ((λ. (#0 #0)) (λ. (#0 #0))) | 10 | exhausted
