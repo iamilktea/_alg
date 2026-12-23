@@ -1,5 +1,5 @@
 資工三 111310558 陳建瑋
-[期末](https://github.com/iamilktea/_alg/tree/main/homework/%E6%9C%9F%E6%9C%AB)
+
 | 第幾週 | 習題內容 | 有上課且準時繳交 | 補交 | 附上請假證明 | 作業連結 |
 | :---: | :--- | :---: | :---: | :---: | :---: |
 | 11 | 蒙地卡羅隨機法 | 是 | | | [Task 11](https://github.com/iamilktea/_alg/tree/main/homework/HW11) |
